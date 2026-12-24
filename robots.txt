@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://hamlothjemmebryggeri.no/sitemap.xml
+Sitemap: https://www.hamlothjemmebryggeri.no/sitemap.xml
